@@ -106,13 +106,7 @@ npm install
 
 ## Como Executar os Testes
 
-Para rodar os testes automatizados, execute:
-
-```bash
-npm test
-```
-
-Ou, caso prefira rodar diretamente com o Mocha:
+Para rodar os testes automatizados, com o Mocha, execute:
 
 ```bash
 npx mocha
